@@ -1,5 +1,4 @@
 package bo.edu.uajms.sistemasbjo.programacionmovil.shanel.surmarket
-
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -9,6 +8,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
 import android.widget.Toast
+import androidx.navigation.fragment.findNavController
 
 class FragmentLogin : Fragment() {
     //Variables de los controles
@@ -62,6 +62,7 @@ class FragmentLogin : Fragment() {
         else if (verifyCredentials(us,pw))
         {
             Toast.makeText(context,R.string.welcome, Toast.LENGTH_SHORT).show()
+            findNavController().navigate(R.id.action_loginFragment)
         }
         else
         {
@@ -73,7 +74,7 @@ class FragmentLogin : Fragment() {
         var isCorrect= true
         if (us.isEmpty())
         {
-            ETXUser.error = getString(R.string.userError)
+                ETXUser.error = getString(R.string.userError)
             isCorrect = false
         }
         else

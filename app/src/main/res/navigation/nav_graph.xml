@@ -2,13 +2,29 @@
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/nav_graph"
-    app:startDestination="@id/FRGRegister">
-
+    android:id="@+id/nav_graph.xml"
+    app:startDestination="@id/FRGLogin"
+    >
     <fragment
-        android:id="@+id/FRGRegister"
-        android:name="bo.edu.uajms.sistemasbjo.programacionmovil.shanel.surmarket.RegisterFragment"
-        android:label="@string/register"
-        tools:layout="@layout/fragment_register" />
+        android:id="@+id/FRGLogin"
+        android:name="bo.edu.uajms.sistemasbjo.programacionmovil.shanel.surmarket.FragmentLogin"
+        android:label="@string/login"
+        tools:layout="@layout/fragment_login"
+        >
+    <action
+        android:id="@+id/action_loginFragment"
+        app:destination="@+id/FRGProductList"
+        />
+        <action
+            android:id="@+id/action_FRGLogin_to_FRGProductList"
+            app:destination="@id/FRGProductList"
+            />
+    </fragment>
+    <fragment
+        android:id="@+id/FRGProductList"
+        android:name="bo.edu.uajms.sistemasbjo.programacionmovil.shanel.surmarket.FragmentProductList"
+        android:label="LISTA DE PRODUCTO"
+        tools:layout="@layout/fragment_product_list"
+        />
 
 </navigation>

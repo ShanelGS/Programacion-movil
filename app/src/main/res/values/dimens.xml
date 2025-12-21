@@ -7,4 +7,16 @@
     <dimen name="padding1">8sp</dimen>
     <dimen name="margin2">8sp</dimen>
     <dimen name="margininitial">90sp</dimen>
+    <dimen name="TitleHeigth">54sp</dimen>
+    <dimen name="TitleElevation">2sp</dimen>
+    <dimen name="paddinghorizontal">6sp</dimen>
+    <dimen name="ImageButtonWidth">40sp</dimen>
+    <dimen name="ImageButtonHeigth">40sp</dimen>
+    <dimen name="padding2">4sp</dimen>
+    <dimen name="cardview_search_heigth">55sp</dimen>
+    <dimen name="cardview_border_radius">14sp</dimen>
+    <dimen name="cardview_border_radius2">30sp</dimen>
+    <dimen name="margin3">4sp</dimen>
+    <dimen name="cardview_image_width">120sp</dimen>
+    <dimen name="cardview_text_size">16sp</dimen>
 </resources>

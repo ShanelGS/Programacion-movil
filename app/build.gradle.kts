@@ -48,5 +48,7 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     implementation(libs.navigation)
     implementation(libs.navigationUi)
+    implementation(libs.glide)
+
 
 }

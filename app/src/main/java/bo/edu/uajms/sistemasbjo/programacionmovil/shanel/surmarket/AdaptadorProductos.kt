@@ -4,7 +4,6 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
-import android.wigidget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
@@ -14,7 +13,6 @@ class AdaptadorProductos(
 ) : RecyclerView.Adapter<AdaptadorProductos.ViewHolderProducto>() {
 
     class ViewHolderProducto(itemView: View) : RecyclerView.ViewHolder(itemView) {
-        val IMVProduct: ImageView = itemView.findViewById(R.id.IMVProduct)
         val TXVProductCategory: TextView = itemView.findViewById(R.id.TXVProductCategory)
         val TXVProductName: TextView = itemView.findViewById(R.id.TXVProductName)
         val TXVProductPrice: TextView = itemView.findViewById(R.id.TXVProductPrice)
